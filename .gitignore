@@ -2,3 +2,9 @@
 ~$*
 *.xls
 *.xlsx
+
+# Python virtual environment.
+.venv/
+
+# Confidential research data :)
+**/data/
